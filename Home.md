@@ -1,2 +1,2 @@
 Welcome to the chrisgoode.github.io wiki! I am totally just testing out the wiki functionality. Here is a picture:
-![is that bill?](https://drive.google.com/open?id=0B7vh3zXQScTHWUk3VFI1U1BvN21uZUtkQ2pOenRkZkhuaEdN)
+![](https://drive.google.com/file/d/1KAazePY8jucq2DF9OL25G_QO98JAiBTE/view?usp=sharing)
